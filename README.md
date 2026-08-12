@@ -25,6 +25,6 @@ Skills: Develop Responsive Website || Bug Fixing || Problem Solving
 
 <img src='https://raw.githubusercontent.com/mmoinulh/mmoinulh/main/icon/tech.webp' alt='linkedin' height='auto' width='auto'>
 
-<a href="https://app.daily.dev/mmoinulh"><img src="https://api.daily.dev/devcards/6c3a3fa5fabf4c518709914d5c8f3f5d.png?r=ge6" width="400" alt="MD. MOINUL HOSSAIN's Dev Card"/></a>
+<a href="https://daily.dev/mmoinulh"><img src="https://api.daily.dev/devcards/v2/tc7OxqGPyG5F8BUqWlmxN.png?type=wide&r=e34" width="652" alt="MD. MOINUL HOSSAIN's Dev Card"/></a>
 
 <p class="has-line-data" data-line-start="0" data-line-end="1">Click Here 👉 <a href="https://gist.github.com/mmoinulh" title="*GITHUB GITS*" color="#ff0000"><em style="color: #ffff00; background-color: #ADD8E6; padding: 5px; border-radius: 5px">GITHUB GITS</em></a></p>
